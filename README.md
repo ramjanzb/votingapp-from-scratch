@@ -136,10 +136,15 @@ Note: The exact variables and values are present in the YAML manifests. If you r
 
 Folder structure
 voteapp/
+
  ├── redis.yml
+
  ├── postgres.yml
+
  ├── vote.yml
+
  ├── result.yml
+
  └── worker.yml
 
 Security and production considerations (short list)
